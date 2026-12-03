@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>Open Tues–Sun, 11am–6pm &nbsp;|&nbsp; (412) 555-0142</span>
+    <select class="lang-select" onchange="window.location.href = this.value">
+      <option value="index.html">English</option>
+      <option value="index.html?lang=es">Español</option>
+    </select>
+  </div>
+</div>
+
+<div class="header">
+  <div class="container header-inner">
+    <a href="index.html"><img src="images/logo.svg" class="logo" width="220" height="60"></a>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+
+    <div class="nav" id="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="#adopt">Adopt</a>
+      <div class="has-dropdown">
+        <a href="#">Get Involved</a>
+        <div class="dropdown">
+          <a href="events.html">Events</a>
+          <a href="#">Volunteer</a>
+          <a href="#">Foster</a>
+        </div>
+      </div>
+      <a href="#about">About</a>
+      <a href="donate.html" class="btn btn-donate" tabindex="1">Donate</a>
+    </div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="slides">
+    <div class="slide active" style="background-image:url(images/hero.svg)">
+      <div class="slide-text">
+        <div class="hero-title">Every animal deserves a second chance</div>
+        <p>Since 2009, Hollow Creek has rescued, rehabilitated and rehomed more than 4,000 dogs and cats in western Pennsylvania.</p>
+        <a href="#adopt" class="btn">Meet our animals</a>
+      </div>
+    </div>
+    <div class="slide" style="background-image:url(images/juniper.svg)">
+      <div class="slide-text">
+        <div class="hero-title">Foster families needed</div>
+        <p>Open your home for a few weeks and save a life. We provide food, supplies and vet care.</p>
+        <a href="#" class="btn">Become a foster</a>
+      </div>
+    </div>
+    <div class="slide" style="background-image:url(images/pepper.svg)">
+      <div class="slide-text">
+        <div class="hero-title">Paws &amp; Pancakes is back!</div>
+        <p>Join us for our annual breakfast fundraiser on January 18.</p>
+        <a href="events.html" class="btn">Get tickets</a>
+      </div>
+    </div>
+  </div>
+  <div class="slide-dots" aria-hidden="true">
+    <a href="#" class="dot active" onclick="goToSlide(0);return false;"></a>
+    <a href="#" class="dot" onclick="goToSlide(1);return false;"></a>
+    <a href="#" class="dot" onclick="goToSlide(2);return false;"></a>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="promo">
+    <img src="images/adopt-banner.svg" alt="banner" class="banner-img">
+  </div>
+
+  <div class="stats">
+    <div class="stat">
+      <img src="images/icon-paw.svg" alt="icon">
+      <span class="stat-num">412</span>
+      <span class="stat-label">animals adopted in 2026</span>
+    </div>
+    <div class="stat">
+      <img src="images/icon-home.svg" alt="icon">
+      <span class="stat-num">86</span>
+      <span class="stat-label">active foster homes</span>
+    </div>
+    <div class="stat">
+      <img src="images/icon-heart.svg" alt="icon">
+      <span class="stat-num">1,240</span>
+      <span class="stat-label">vet visits funded by donors</span>
+    </div>
+  </div>
+
+  <div class="section" id="adopt">
+    <h1>Meet Our Adoptable Animals</h1>
+    <p class="intro">Each of our animals is spayed or neutered, vaccinated and microchipped before going home. <a href="#">Learn about our adoption process</a> or browse a few of our current residents below.</p>
+
+    <div class="cards">
+      <div class="card">
+        <img src="images/biscuit.svg">
+        <div class="card-body">
+          <h4>Biscuit</h4>
+          <p class="meta">Beagle mix · 3 years · Male</p>
+          <p>Biscuit is a snuggly, food-motivated guy who loves long sniffy walks and a good belly rub. Great with kids and other dogs.</p>
+          <a href="#">Read more</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/juniper.svg">
+        <div class="card-body">
+          <h4>Juniper</h4>
+          <p class="meta">Domestic shorthair · 9 years · Female</p>
+          <p>Juniper is a calm senior lady looking for a quiet home with a sunny windowsill. She is shy at first but very affectionate once she trusts you.</p>
+          <a href="#">Read more</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="images/pepper.svg">
+        <div class="card-body">
+          <h4>Pepper <span class="badge" data-tip="Special needs animals may require medication or extra vet visits. Ask staff for details.">Special needs</span></h4>
+          <p class="meta">Pit bull mix · 5 years · Female</p>
+          <p>Pepper is deaf, but that doesn't slow her down! She knows hand signals for sit, down and come and is ready for an experienced owner.</p>
+          <a href="#">Read more</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section about" id="about">
+    <div class="about-text">
+      <h3>About Hollow Creek</h3>
+      <p>Hollow Creek Animal Rescue is a volunteer-run, foster-based 501(c)(3) nonprofit. We don't have a shelter building — every animal in our care lives with a foster family until they find their forever home.</p>
+      <p>We focus on the animals that have the hardest time getting adopted: seniors, animals with medical needs and those who just need a little extra patience.</p>
+      <a href="#" class="text-link">Read our 2025 annual report</a>
+    </div>
+    <div class="about-quote">
+      <p class="quote">"Adopting Juniper's sister through Hollow Creek was the best decision we ever made. The team supported us every step of the way."</p>
+      <p class="quote-by">— The Martinez family, Bethel Park</p>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <div class="newsletter-title">Get rescue news in your inbox</div>
+    <form id="newsletter-form" novalidate>
+      <input type="text" id="nl-email" placeholder="Email address">
+      <div class="btn" id="nl-submit" onclick="submitNewsletter()">Sign up</div>
+    </form>
+    <div class="nl-msg" id="nl-msg"></div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="container footer-inner">
+    <div>
+      <img src="images/logo.svg" width="180" height="49" class="footer-logo">
+      <p>PO Box 1234, Pittsburgh, PA 15201<br>info@hollowcreekrescue.example</p>
+    </div>
+    <div>
+      <div class="footer-heading">Quick links</div>
+      <a href="#adopt">Adopt</a><br>
+      <a href="events.html">Events</a><br>
+      <a href="donate.html">Donate</a>
+    </div>
+    <div>
+      <div class="footer-heading">Follow us</div>
+      <div class="social">
+        <a href="#"><img src="images/social-facebook.svg"></a>
+        <a href="#"><img src="images/social-instagram.svg"></a>
+        <a href="#"><img src="images/social-youtube.svg"></a>
+      </div>
+    </div>
+  </div>
+  <p class="copyright">© 2026 Hollow Creek Animal Rescue. Fictional organization — demo site for accessibility testing.</p>
+</div>
+
+<!-- Newsletter popup -->
+<div class="modal-overlay" id="promo-modal">
+  <div class="modal">
+    <div class="modal-close" onclick="closeModal()">×</div>
+    <div class="modal-title">Before you go…</div>
+    <p>December gifts are matched up to $10,000 by our friends at Riverside Veterinary. Double your impact today!</p>
+    <a href="donate.html" class="btn">Give now</a>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

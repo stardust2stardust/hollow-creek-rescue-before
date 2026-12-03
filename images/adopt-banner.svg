@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#f3c98b"/>
+      <stop offset="1" stop-color="#f7dfb8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="160" rx="14" fill="url(#g)"/>
+  <text x="40" y="72" font-family="Georgia, serif" font-size="40" font-weight="bold" fill="#ffffff">Adopt. Don't Shop.</text>
+  <text x="40" y="112" font-family="Arial, sans-serif" font-size="20" fill="#fdf3e4">Adoption fees waived for senior pets all December</text>
+  <circle cx="790" cy="80" r="52" fill="#ffffff" opacity=".35"/>
+  <g fill="#ffffff">
+    <ellipse cx="790" cy="92" rx="18" ry="14"/>
+    <circle cx="768" cy="70" r="8"/><circle cx="782" cy="58" r="8"/>
+    <circle cx="798" cy="58" r="8"/><circle cx="812" cy="70" r="8"/>
+  </g>
+</svg>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>Open Tues–Sun, 11am–6pm &nbsp;|&nbsp; (412) 555-0142</span>
+    <select class="lang-select" onchange="window.location.href = this.value">
+      <option value="donate.html">English</option>
+      <option value="donate.html?lang=es">Español</option>
+    </select>
+  </div>
+</div>
+
+<div class="header">
+  <div class="container header-inner">
+    <a href="index.html"><img src="images/logo.svg" class="logo" width="220" height="60"></a>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+
+    <div class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#adopt">Adopt</a>
+      <div class="has-dropdown">
+        <a href="#">Get Involved</a>
+        <div class="dropdown">
+          <a href="events.html">Events</a>
+          <a href="#">Volunteer</a>
+          <a href="#">Foster</a>
+        </div>
+      </div>
+      <a href="index.html#about">About</a>
+      <a href="donate.html" class="btn btn-donate" tabindex="1">Donate</a>
+    </div>
+  </div>
+</div>
+
+<div class="page-banner">
+  <div class="container">
+    <div class="page-title">Make a Gift</div>
+    <p>Your donation provides food, shelter and medical care for animals waiting for their forever homes.</p>
+  </div>
+</div>
+
+<div class="session-warning" id="session-warning">
+  For your security, this form will reset in <strong id="countdown">2:00</strong>.
+</div>
+
+<div class="container donate-layout">
+
+  <div class="donate-form-wrap">
+    <form id="donate-form" novalidate>
+
+      <div class="form-section-title">1. Choose an amount</div>
+
+      <div class="freq">
+        <div class="freq-opt selected" onclick="selectFreq(this)">One-time</div>
+        <div class="freq-opt" onclick="selectFreq(this)">Monthly</div>
+      </div>
+
+      <div class="amounts">
+        <div class="amount" onclick="selectAmount(this)" data-value="25">$25</div>
+        <div class="amount selected" onclick="selectAmount(this)" data-value="50">$50</div>
+        <div class="amount" onclick="selectAmount(this)" data-value="100">$100</div>
+        <div class="amount" onclick="selectAmount(this)" data-value="250">$250</div>
+      </div>
+      <div class="field">
+        <label>Other amount</label>
+        <input type="text" id="other-amount" placeholder="$">
+      </div>
+      <p class="impact" id="impact">$50 vaccinates two kittens.</p>
+
+      <div class="form-section-title">2. Your information</div>
+
+      <div class="field-row">
+        <div class="field">
+          <label>First name <span class="req">*</span></label>
+          <input type="text" id="first" name="first">
+        </div>
+        <div class="field">
+          <label>Last name <span class="req">*</span></label>
+          <input type="text" id="last" name="last">
+        </div>
+      </div>
+      <div class="field">
+        <label>Email <span class="req">*</span></label>
+        <input type="text" id="email" name="email">
+      </div>
+      <div class="field">
+        <label>Phone</label>
+        <input type="text" id="phone" name="phone">
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label>ZIP code <span class="req">*</span></label>
+          <input type="text" id="zip" name="zip">
+        </div>
+        <div class="field">
+          <label>Country</label>
+          <select id="country">
+            <option>United States</option>
+            <option>Canada</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Dedicate this gift <span class="help" data-tip="Your honoree's name will appear on our Wall of Love page.">?</span></label>
+        <input type="text" id="dedication" placeholder="In honor or memory of…">
+      </div>
+
+      <div class="checkbox-row" onclick="toggleCheck(this)">
+        <input type="checkbox" id="cover-fees" class="real-check">
+        <span class="fake-check"></span>
+        <span>Add $2.10 to cover processing fees so 100% of my gift goes to the animals</span>
+      </div>
+
+      <p class="next-step">You'll enter payment details securely on the next step.</p>
+
+      <div class="form-error" id="form-error"></div>
+
+      <div class="btn btn-large" id="donate-submit" onclick="submitDonation()">Continue to payment</div>
+    </form>
+
+    <div class="thank-you hidden" id="thank-you">Thank you! Redirecting you to our secure payment page…</div>
+  </div>
+
+  <div class="donate-sidebar">
+    <div class="sidebar-box">
+      <div class="sidebar-title">Where your money goes</div>
+      <ul>
+        <li>$25 — A week of food for a foster dog</li>
+        <li>$50 — Vaccines for two kittens</li>
+        <li>$100 — A microchip and spay/neuter</li>
+        <li>$250 — Emergency surgery fund</li>
+      </ul>
+    </div>
+    <div class="sidebar-box">
+      <div class="sidebar-title">Other ways to give</div>
+      <p>Mail a check to PO Box 1234, Pittsburgh, PA 15201, or <a href="#">shop our Amazon wishlist</a>.</p>
+      <p class="small">Hollow Creek Animal Rescue is a 501(c)(3) nonprofit. EIN 00-0000000.</p>
+    </div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="container footer-inner">
+    <div>
+      <img src="images/logo.svg" width="180" height="49" class="footer-logo">
+      <p>PO Box 1234, Pittsburgh, PA 15201<br>info@hollowcreekrescue.example</p>
+    </div>
+    <div>
+      <div class="footer-heading">Quick links</div>
+      <a href="index.html#adopt">Adopt</a><br>
+      <a href="events.html">Events</a><br>
+      <a href="donate.html">Donate</a>
+    </div>
+    <div>
+      <div class="footer-heading">Follow us</div>
+      <div class="social">
+        <a href="#"><img src="images/social-facebook.svg"></a>
+        <a href="#"><img src="images/social-instagram.svg"></a>
+        <a href="#"><img src="images/social-youtube.svg"></a>
+      </div>
+    </div>
+  </div>
+  <p class="copyright">© 2026 Hollow Creek Animal Rescue. Fictional organization — demo site for accessibility testing.</p>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

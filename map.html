@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Map</title>
+<style>
+  body{margin:0;font-family:Arial,sans-serif;background:#e6efe9;height:100vh;position:relative;overflow:hidden}
+  .road{position:absolute;background:#fff}
+  .r1{left:0;right:0;top:45%;height:14px}
+  .r2{top:0;bottom:0;left:38%;width:14px}
+  .r3{left:0;right:0;top:75%;height:8px;transform:rotate(-8deg)}
+  .park{position:absolute;left:58%;top:10%;width:30%;height:28%;background:#c8dfc9;border-radius:8px}
+  .pin{position:absolute;left:41%;top:36%;width:22px;height:22px;background:#d9534f;border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+  .label{position:absolute;left:46%;top:35%;font-size:12px;background:#fff;padding:3px 6px;border-radius:3px;color:#555}
+</style>
+</head>
+<body>
+  <div class="road r1"></div><div class="road r2"></div><div class="road r3"></div>
+  <div class="park"></div>
+  <div class="pin"></div>
+  <div class="label">Bethel Park Community Center</div>
+</body>
+</html>

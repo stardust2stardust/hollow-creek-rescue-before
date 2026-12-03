@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" width="220" height="60">
+  <circle cx="30" cy="30" r="26" fill="#2f6f5e"/>
+  <g fill="#fff">
+    <ellipse cx="30" cy="36" rx="9" ry="7"/>
+    <circle cx="19" cy="25" r="4"/>
+    <circle cx="26" cy="19" r="4"/>
+    <circle cx="34" cy="19" r="4"/>
+    <circle cx="41" cy="25" r="4"/>
+  </g>
+  <text x="64" y="27" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="#2f6f5e">Hollow Creek</text>
+  <text x="64" y="47" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" fill="#d98c3f">ANIMAL RESCUE</text>
+</svg>

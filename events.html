@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Home</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>Open Tues–Sun, 11am–6pm &nbsp;|&nbsp; (412) 555-0142</span>
+    <select class="lang-select" onchange="window.location.href = this.value">
+      <option value="events.html">English</option>
+      <option value="events.html?lang=es">Español</option>
+    </select>
+  </div>
+</div>
+
+<div class="header">
+  <div class="container header-inner">
+    <a href="index.html"><img src="images/logo.svg" class="logo" width="220" height="60"></a>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+
+    <div class="nav" id="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#adopt">Adopt</a>
+      <div class="has-dropdown">
+        <a href="#" class="active">Get Involved</a>
+        <div class="dropdown">
+          <a href="events.html">Events</a>
+          <a href="#">Volunteer</a>
+          <a href="#">Foster</a>
+        </div>
+      </div>
+      <a href="index.html#about">About</a>
+      <a href="donate.html" class="btn btn-donate" tabindex="1">Donate</a>
+    </div>
+  </div>
+</div>
+
+<div class="page-banner">
+  <div class="container">
+    <div class="page-title">Events</div>
+    <p>Adoption days, fundraisers and volunteer orientations across the Pittsburgh area.</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="tabs">
+    <div class="tab-list">
+      <div class="tab active" onclick="showTab('upcoming', this)">Upcoming events</div>
+      <div class="tab" onclick="showTab('past', this)">Past events</div>
+    </div>
+
+    <div class="tab-panel" id="upcoming">
+      <table class="events-table">
+        <tr class="table-head">
+          <td><b>Date</b></td>
+          <td><b>Event</b></td>
+          <td><b>Location</b></td>
+          <td><b>Cost</b></td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>Sat, Dec 13</td>
+          <td>Holiday Adoption Day</td>
+          <td>Lawrenceville Pet Supply, 4512 Butler St</td>
+          <td>Free</td>
+          <td><a href="#" target="_blank">Details</a></td>
+        </tr>
+        <tr>
+          <td>Thu, Jan 8</td>
+          <td>New Volunteer Orientation</td>
+          <td>Carnegie Library – Squirrel Hill, Meeting Room B</td>
+          <td>Free</td>
+          <td><a href="#" target="_blank">Details</a></td>
+        </tr>
+        <tr>
+          <td>Sun, Jan 18</td>
+          <td>Paws &amp; Pancakes Breakfast</td>
+          <td>Bethel Park Community Center</td>
+          <td>$25 / $10 kids</td>
+          <td><a href="#" target="_blank">Details</a></td>
+        </tr>
+        <tr>
+          <td>Sat, Feb 14</td>
+          <td>Valentine's Kitten Shower</td>
+          <td>Online</td>
+          <td>Donation</td>
+          <td><a href="#" target="_blank">Details</a></td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="tab-panel hidden" id="past">
+      <table class="events-table">
+        <tr class="table-head">
+          <td><b>Date</b></td>
+          <td><b>Event</b></td>
+          <td><b>Raised</b></td>
+        </tr>
+        <tr><td>Oct 25</td><td>Howl-o-ween Costume Walk</td><td>$3,420</td></tr>
+        <tr><td>Sep 13</td><td>Clear the Shelters Weekend</td><td>31 adoptions</td></tr>
+        <tr><td>Jun 7</td><td>Summer Yard Sale</td><td>$1,980</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <h2>Featured: Paws &amp; Pancakes</h2>
+      <p>Our biggest fundraiser of the year! All-you-can-eat pancakes, a silent auction, and adoptable dogs to meet. Every ticket feeds a foster animal for a week.</p>
+      <p><span class="required-note">Tickets are limited.</span> Children under 3 eat free.</p>
+      <a href="#" class="btn" id="ticket-btn">Buy tickets</a>
+    </div>
+    <div>
+      <iframe src="map.html" class="map" width="100%" height="260"></iframe>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <div class="faq-q" role="button" aria-expanded="false" onclick="toggleFaq(this)">Can I bring my own dog to adoption events?</div>
+        <div class="faq-a">Please leave your pets at home. Many of our animals are still learning to feel safe around other dogs. If you're considering adopting a second dog, we can schedule a private meet-and-greet.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" role="button" aria-expanded="false" onclick="toggleFaq(this)">Do I need to register for volunteer orientation?</div>
+        <div class="faq-a">Yes. Space is limited to 20 people per session. Use the Details link in the table above to register.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" role="button" aria-expanded="false" onclick="toggleFaq(this)">Are events wheelchair accessible?</div>
+        <div class="faq-a">All of our 2026–27 venues have step-free entrances and accessible restrooms. Contact us if you need other accommodations and we'll do our best to help.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="newsletter">
+    <div class="newsletter-title">Never miss an event</div>
+    <form id="newsletter-form" novalidate>
+      <input type="text" id="nl-email" placeholder="Email address">
+      <div class="btn" id="nl-submit" onclick="submitNewsletter()">Sign up</div>
+    </form>
+    <div class="nl-msg" id="nl-msg"></div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="container footer-inner">
+    <div>
+      <img src="images/logo.svg" width="180" height="49" class="footer-logo">
+      <p>PO Box 1234, Pittsburgh, PA 15201<br>info@hollowcreekrescue.example</p>
+    </div>
+    <div>
+      <div class="footer-heading">Quick links</div>
+      <a href="index.html#adopt">Adopt</a><br>
+      <a href="events.html">Events</a><br>
+      <a href="donate.html">Donate</a>
+    </div>
+    <div>
+      <div class="footer-heading">Follow us</div>
+      <div class="social">
+        <a href="#"><img src="images/social-facebook.svg"></a>
+        <a href="#"><img src="images/social-instagram.svg"></a>
+        <a href="#"><img src="images/social-youtube.svg"></a>
+      </div>
+    </div>
+  </div>
+  <p class="copyright">© 2026 Hollow Creek Animal Rescue. Fictional organization — demo site for accessibility testing.</p>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
